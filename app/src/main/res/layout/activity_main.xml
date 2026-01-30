@@ -1,0 +1,16 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <EditText android:id="@+id/etName" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Name" />
+    <EditText android:id="@+id/etReg" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Reg Number" />
+    <EditText android:id="@+id/etCourse" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Course" />
+
+    <Button android:id="@+id/btnAdd" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="ADD" />
+    <Button android:id="@+id/btnView" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="VIEW ALL" />
+    <Button android:id="@+id/btnDelete" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="DELETE" />
+
+    <TextView android:id="@+id/tvResult" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:textSize="16sp" />
+</LinearLayout>
